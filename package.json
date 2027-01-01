@@ -74,7 +74,7 @@
     "@astrojs/sitemap": "^3.7.4",
     "@astrojs/svelte": "^9.0.1",
     "@astrojs/ts-plugin": "^1.10.12",
-    "@astrojs/vercel": "^11.0.11",
+    "@astrojs/vercel": "^12.0.3",
     "@emnapi/runtime": "^1.11.3",
     "@typescript-eslint/parser": "^8.71.1",
     "concurrently": "^10.0.6",
